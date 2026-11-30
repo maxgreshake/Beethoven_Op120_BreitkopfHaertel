@@ -49143,8 +49143,6 @@
                                  <beam xml:id="beam-0000000559304262">
                                     <tuplet xml:id="tuplet-0000000956448814" bracket.visible="false"
                                        num="3" num.visible="false" numbase="2">
-                                       <note xml:id="note-0000001076159734" accid.ges="s" dur="16"
-                                          oct="6" pname="c" stem.dir="down"/>
                                        <note xml:id="note-0000000402604599" dur="16" oct="6"
                                           pname="c" stem.dir="down">
                                           <accid xml:id="coxcce0f-033a-45d6-88a2-f04b205292a2"
@@ -52612,7 +52610,6 @@
                               <space xml:id="elf99487-7e96-4544-930e-e89728579de8" dur="8"/>
                               <note xml:id="note-0000001431809220" dur="4" oct="4" pname="g"
                                  stem.dir="down"/>
-                              <space xml:id="space-0000000730635164" dur="8"/>
                               <clef xml:id="c937106e-4116-4b2c-9f1b-58ae38c38376" shape="F" line="4"
                                  visible="false"/>
                            </layer>
@@ -53150,14 +53147,14 @@
                                  fontsize="120.00%" fontweight="bold">VAR. XXX</rend>
                            </label>
                            <staffDef xml:id="x88600e99-ae06-43ab-ba7b-4ba7d661c8cd" lines="5" n="1">
-                              <keySig xml:id="x64958a96-7e7c-4f8b-b5e5-58296f726f3d"/>
+                              <keySig xml:id="x64958a96-7e7c-4f8b-b5e5-58296f726f3d" sig="3f"/>
                               <clef xml:id="x3c4b652e-04a4-4300-a04e-75b77bc5946f" shape="G"
                                  line="2"/>
                               <meterSig xml:id="xe05b14a1-e089-43c9-bb38-1cf30807f0a6" count="4"
                                  unit="4" sym="common"/>
                            </staffDef>
                            <staffDef xml:id="xc77bf70d-98f4-442b-b1f3-3a3dd621b3c8" lines="5" n="2">
-                              <keySig xml:id="xa1dc3602-f418-47dd-b981-791f0a51d392"/>
+                              <keySig xml:id="xa1dc3602-f418-47dd-b981-791f0a51d392" sig="3f"/>
                               <clef xml:id="xa5fa4bb2-0cd8-4eb5-b7a0-3b647d72a1a4" shape="F"
                                  line="4"/>
                               <meterSig xml:id="x64a83074-ad1c-411c-a786-1c9d26fbba29" count="4"
