@@ -14980,8 +14980,8 @@
                            </label>
                            <staffDef xml:id="xe71471d0-a0ab-4885-b097-6eb1d458bc67" lines="5" n="1">
                               <keySig xml:id="xcae9e829-0d28-4f71-85bd-d336b55daaac" sig="0">
-                                 <keyAccid xml:id="f64083ec-4044-4686-a672-b6fc063dba61" accid="n" pname="e" oct="5"/>
-                                 <keyAccid xml:id="a12e9233-9841-4c17-b4c1-8f1acd994d57" accid="n" pname="b" oct="4"/>
+                                 <keyAccid xml:id="f64083ec-4044-4686-a672-b6fc063dba61" accid="n" pname="b" oct="4"/>
+                                 <keyAccid xml:id="a12e9233-9841-4c17-b4c1-8f1acd994d57" accid="n" pname="e" oct="5"/>
                                  <keyAccid xml:id="a58b762b-97e0-4d79-aec8-4016c0f95f09" accid="n" pname="a" oct="4"/>
                               </keySig>
                               <clef xml:id="xf030e3e0-5180-4c41-823a-e76fbbc63df7" shape="G" line="2"/>
@@ -14989,8 +14989,8 @@
                            </staffDef>
                            <staffDef xml:id="x0ab46b1d-516a-4504-a7fc-cd80f5147bbd" lines="5" n="2">
                               <keySig xml:id="x74f9848c-58ca-40b0-98b5-302a1b3fa5c8" sig="0">
-                                 <keyAccid xml:id="ce4538ca-8e1a-4217-aff7-fa5a4ec7f88b" accid="n" pname="e" oct="3"/>
-                                 <keyAccid xml:id="b12e9233-9841-4c17-b4c1-8f1acd994d57" accid="n" pname="b" oct="2"/>
+                                 <keyAccid xml:id="ce4538ca-8e1a-4217-aff7-fa5a4ec7f88b" accid="n" pname="b" oct="2"/>
+                                 <keyAccid xml:id="b12e9233-9841-4c17-b4c1-8f1acd994d57" accid="n" pname="e" oct="3"/>
                                  <keyAccid xml:id="t58b762b-97e0-4d79-aec8-4016c0f95f09" accid="n" pname="a" oct="2"/>
                               </keySig>
                               <clef xml:id="x50ae51ab-5b30-4a93-9540-0bd49092816e" shape="F" line="4"/>
