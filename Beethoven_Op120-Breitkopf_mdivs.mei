@@ -18168,14 +18168,14 @@
                                  fontsize="120.00%" fontweight="bold">VAR. X</rend>
                            </label>
                            <staffDef xml:id="xe71471d0-a0ab-4885-b097-6eb1d458bc67" lines="5" n="1">
-                              <keySig xml:id="xcae9e829-0d28-4f71-85bd-d336b55daaac" sig="3n"/>
+                              <keySig xml:id="xcae9e829-0d28-4f71-85bd-d336b55daaac" sig="0"/>
                               <clef xml:id="xf030e3e0-5180-4c41-823a-e76fbbc63df7" shape="G"
                                  line="2"/>
                               <meterSig xml:id="xe3b7d361-44ee-448b-8e66-3a042614d082" count="3"
                                  unit="4"/>
                            </staffDef>
                            <staffDef xml:id="x0ab46b1d-516a-4504-a7fc-cd80f5147bbd" lines="5" n="2">
-                              <keySig xml:id="x74f9848c-58ca-40b0-98b5-302a1b3fa5c8" sig="3n"/>
+                              <keySig xml:id="x74f9848c-58ca-40b0-98b5-302a1b3fa5c8" sig="0"/>
                               <clef xml:id="x50ae51ab-5b30-4a93-9540-0bd49092816e" shape="F"
                                  line="4"/>
                               <meterSig xml:id="xe7e3c56f-587e-4769-8ab9-120f630b43ea" count="3"
@@ -20873,22 +20873,14 @@
                                  fontsize="120.00%" fontweight="bold">VAR. XI</rend>
                            </label>
                            <staffDef xml:id="x79d935c8-78e1-45d6-817c-fa4d017ae54c" lines="5" n="1">
-                              <keySig xml:id="x2e1ca5a2-0e7b-448f-8994-8b1a79d6c7cb" sig="0">
-                                 <keyAccid xml:id="f64083ec-4044-4686-a672-b6fc063dba61" accid="n" pname="b" oct="4"/>
-                                 <keyAccid xml:id="a12e9233-9841-4c17-b4c1-8f1acd994d57" accid="n" pname="e" oct="5"/>
-                                 <keyAccid xml:id="a58b762b-97e0-4d79-aec8-4016c0f95f09" accid="n" pname="a" oct="4"/>
-                              </keySig>
+                              <keySig xml:id="x2e1ca5a2-0e7b-448f-8994-8b1a79d6c7cb" sig="0"/>
                               <clef xml:id="xa6a4616d-1d47-4008-94fa-a7ec3ab8941e" shape="G"
                                  line="2"/>
                               <meterSig xml:id="x23cddca0-d1bc-4a5b-a738-445e406121e8" count="3"
                                  unit="4"/>
                            </staffDef>
                            <staffDef xml:id="x5ab7e55c-873e-4f63-842a-949b12a8311e" lines="5" n="2">
-                              <keySig xml:id="x535a883c-23f2-4792-8586-0f4afd3dec71" sig="0">
-                                 <keyAccid xml:id="ce4538ca-8e1a-4217-aff7-fa5a4ec7f88b" accid="n" pname="b" oct="2"/>
-                                 <keyAccid xml:id="b12e9233-9841-4c17-b4c1-8f1acd994d57" accid="n" pname="e" oct="3"/>
-                                 <keyAccid xml:id="t58b762b-97e0-4d79-aec8-4016c0f95f09" accid="n" pname="a" oct="2"/>
-                              </keySig>
+                              <keySig xml:id="x535a883c-23f2-4792-8586-0f4afd3dec71" sig="0"/>
                               <clef xml:id="x85c4587a-4adc-40af-9dac-77790183603f" shape="F"
                                  line="4"/>
                               <meterSig xml:id="xefc93224-ee4c-43f7-8d28-00df14bb858e" count="3"
