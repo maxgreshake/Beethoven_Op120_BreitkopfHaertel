@@ -68,6 +68,12 @@
             </changeDesc>
             <date xml:id="gttrtd09" isodate="2026-11-03"/>
          </change>
+         <change xml:id="crsmg07122026" n="6" resp="#rsenc10092026 #mgenc10092026">
+            <changeDesc xml:id="cdrsmg07122026">
+               <p xml:id="z6u85a9d-97cc-4dee-9e0c-bf345479985c"> Minor corrections of accids and other errors in the data (with help of the accidchecker dev-version).</p>
+            </changeDesc>
+            <date xml:id="gdrrtd09" isodate="2026-12-07"/>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="m0bso2d">

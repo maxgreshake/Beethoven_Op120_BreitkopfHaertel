@@ -25,70 +25,24 @@
       </fileDesc>
       <encodingDesc xml:id="encodingdesc-0000001422054859">
          <appInfo xml:id="appinfo-0000001130507750">
-            <application xml:id="application-0000001655929241" isodate="2020-04-02T21:57:21"
-               version="2.7.0-dev-02b4f36">
-               <name xml:id="name-0000001962172014">Verovio</name>
-               <p xml:id="p-0000001466155966">Transcoded from MusicXML</p>
-            </application>
-            <application xml:id="amoradh" enddate="2026-11-03T10:54:41"
-               startdate="2023-08-14T16:51:29" version="1.4.2">
-               <name xml:id="n5p59u8">mei-friend</name>
-               <p xml:id="p43m091">First edit by mei-friend 0.10.2, 12 August 2023.</p>
-            </application>
-            <application xml:id="mei40To50" version="v1.1">
-               <name xml:id="nf9t67v1">mei40To50.xsl</name>
-               <ptr xml:id="ph3cp18"
-                  target="https://github.com/music-encoding/encoding-tools/blob/main/mei40To50/mei40To50.xsl"
-               />
+            <application xml:id="q698bb2f-2756-4ba7-8f4a-6eec8965b97f" version="v1.1">
+               <name xml:id="u698bb2f-2756-4ba7-8f4a-6eec8965b97f">Duplication</name>
+               <p>Duplication of Beethoven_Op120-Breitkopf.mei file</p>
             </application>
          </appInfo>
       </encodingDesc>
       <revisionDesc xml:id="rnx9ab71">
-         <change xml:id="cirwhii2" n="1" resp="#mei40To50">
-            <changeDesc xml:id="chx2yfo1">
-               <p xml:id="pqvtoq51">Converted to MEI version 5.0 using mei40To50.xsl, version
-                  1.1</p>
+         <change xml:id="crsmg04112026" n="1" resp="#rsenc10092026 #mgenc10092026">
+            <changeDesc xml:id="cdrsmg04112026">
+               <p xml:id="t6u85a9d-97cc-4dee-9e0c-bf345479985c"> Restructured in mdiv elements for each variation with own measure counting.</p>
             </changeDesc>
-            <date xml:id="d5drtd4" isodate="2025-08-26"/>
+            <date xml:id="gdrrtd09" isodate="2026-11-04"/>
          </change>
-         <change xml:id="crsmg10092026" n="2" resp="#rsenc10092026 #mgenc10092026">
-            <changeDesc xml:id="cdrsmg10092026">
-               <p xml:id="fiuff3feief3if3fh9786">fixed @left="rptstart"</p>
+         <change xml:id="crsmg07122026" n="2" resp="#rsenc10092026 #mgenc10092026">
+            <changeDesc xml:id="cdrsmg07122026">
+               <p xml:id="z6u85a9d-97cc-4dee-9e0c-bf345479985c"> Minor corrections of accids and other errors in the data (with help of the accidchecker dev-version).</p>
             </changeDesc>
-            <date xml:id="d5drtd09" isodate="2026-09-10"/>
-         </change>
-         <change xml:id="crsmg19102026" n="3" resp="#rsenc10092026 #mgenc10092026">
-            <changeDesc xml:id="cdrsmg19102026">
-               <p xml:id="fiuff3feief3if3fh9789">minor changes/corrections in comparison with
-                  Breitkopf &amp; Härtel edition 1862–90, B.165.</p>
-            </changeDesc>
-            <date xml:id="f6rrtd09" isodate="2026-10-19"/>
-         </change>
-         <change xml:id="crsmg28102026" n="4" resp="#rsenc10092026 #mgenc10092026">
-            <changeDesc xml:id="cdrsmg28102026">
-               <p xml:id="dd965a9d-97cc-4dee-9e0c-bf345479985c">fixed layers and dynamics in
-                  comparison with Breitkopf &amp; Härtel edition 1862–90, B.165.</p>
-            </changeDesc>
-            <date xml:id="f6trtd09" isodate="2026-10-28"/>
-         </change>
-         <change xml:id="crsmg03112026" n="5" resp="#rsenc10092026 #mgenc10092026">
-            <changeDesc xml:id="cdrsmg03112026">
-               <p xml:id="zzuu5a9d-97cc-4dee-9e0c-bf345479985c">fixed scoreDefs and variation names
-                  in comparison with Breitkopf &amp; Härtel edition 1862–90, B.165.</p>
-            </changeDesc>
-            <date xml:id="gttrtd09" isodate="2026-11-03"/>
-         </change>
-         <change xml:id="crsrr03112026" n="6" resp="#rsenc10092026 #mgenc10092026">
-            <changeDesc xml:id="cttsmg03112026">
-               <p xml:id="zzuu5a8d-97cc-4dee-9e0c-bf345479985c">created mdivs for each variation</p>
-            </changeDesc>
-            <date xml:id="gtt23d10" isodate="2026-11-04"/>
-         </change>
-         <change xml:id="crsrr05112026" n="7" resp="#rsenc10092026 #mgenc10092026">
-            <changeDesc xml:id="ctppsmg03112026">
-               <p xml:id="zzuu5a8d-97cc-4dee-9e0c-bf345470085c">created new varationwise measurecountings</p>
-            </changeDesc>
-            <date xml:id="gtt23z10" isodate="2026-11-04"/>
+            <date xml:id="gdrrtd09" isodate="2026-12-07"/>
          </change>
       </revisionDesc>
    </meiHead>
