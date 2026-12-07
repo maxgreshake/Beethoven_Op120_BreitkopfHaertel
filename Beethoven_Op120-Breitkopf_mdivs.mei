@@ -705,10 +705,7 @@
                            </staff>
                            <staff xml:id="staff-0000000576497904" n="2">
                               <layer xml:id="layer-0000001452591823" n="1">
-                                 <note xml:id="note-0000001117275116" dur="4" oct="2" pname="b"
-                                    stem.dir="up">
-                                    <accid xml:id="accid-0000001054722019" accid.ges="n"/>
-                                 </note>
+                                 <note xml:id="note-0000001117275116" dur="4" oct="2" pname="b" stem.dir="up"/>
                                  <note xml:id="note-0000001369186773" dur="4" oct="2" pname="g"
                                     stem.dir="up">
                                     <artic xml:id="artic-0000001041861484" artic="stacc"/>
@@ -2780,9 +2777,7 @@
                                        <accid xml:id="accid-0000000172506064" accid="n"/>
                                     </note>
                                     <note xml:id="note-0000000214412234" oct="5" pname="f"/>
-                                    <note xml:id="note-0000000148857172" oct="6" pname="c">
-                                       <accid xml:id="accid-0000000024041049" accid.ges="n"/>
-                                    </note>
+                                    <note xml:id="note-0000000148857172" accid.ges="n" oct="6" pname="c"/>
                                  </chord>
                                  <chord xml:id="chord-0000000558819469" dur="4" stem.dir="down">
                                     <note xml:id="note-0000001235987609" oct="5" pname="d">
@@ -6130,8 +6125,7 @@
                                     <note xml:id="note-0000000330685993" oct="4" pname="b">
                                        <accid xml:id="accid-0000000151805915" accid="f"/>
                                     </note>
-                                    <note xml:id="note-0000002021877176" accid.ges="f" oct="5"
-                                       pname="d">
+                                    <note xml:id="note-0000002021877176" oct="5" pname="d">
                                        <accid xml:id="accid-0000001085362057" accid="f"/>
                                     </note>
                                     <note xml:id="note-0000000022041563" oct="5" pname="e"/>
@@ -14936,8 +14930,7 @@
                                        stem.dir="down"/>
                                     <note xml:id="note-0000000974641000" dur="8" oct="4" pname="c"
                                        stem.dir="down"/>
-                                    <note xml:id="note-0000001933511331" dur="8" oct="3" pname="f"
-                                       stem.dir="down"/>
+                                    <note xml:id="note-0000001933511331" accid.ges="s" dur="8" oct="3" pname="f" stem.dir="down"/>
                                     <note xml:id="note-0000000802393713" dur="8" oct="4" pname="c"
                                        stem.dir="down"/>
                                  </beam>
@@ -18082,10 +18075,8 @@
                                  <note xml:id="note-0000001868511306" accid.ges="s" dur="4" oct="2"
                                     pname="f" stem.dir="up"/>
                                  <chord xml:id="chord-0000002141806816" dur="4" stem.dir="up">
-                                    <note xml:id="note-0000000669454126" accid.ges="s" oct="2"
-                                       pname="f">
-                                       <accid xml:id="c6660b04-ad2c-41cd-a7d4-25761f7fd6f5"
-                                          accid="s"/>
+                                    <note xml:id="note-0000000669454126" oct="2" pname="f">
+                                       <accid xml:id="c6660b04-ad2c-41cd-a7d4-25761f7fd6f5" accid="s"/>
                                     </note>
                                     <note xml:id="note-0000001226265498" oct="3" pname="f">
                                        <accid xml:id="accid-0000000443664627" accid="s"/>
@@ -23653,9 +23644,7 @@
                               </beam>
                               <beam xml:id="beam-0000002111166244">
                                  <chord xml:id="chord-0000000010518662" dur="8" stem.dir="down">
-                                    <note xml:id="note-0000001646247174" oct="5" pname="a">
-                                       <accid xml:id="accid-0000000296945470"/>
-                                    </note>
+                                    <note xml:id="note-0000001646247174" accid.ges="s" oct="5" pname="a"/>
                                     <note xml:id="note-0000001146123991" oct="6" pname="d">
                                        <accid xml:id="accid-0000002125086794" accid="s"/>
                                     </note>
@@ -27225,10 +27214,8 @@
                                           <accid xml:id="ebf6ca88-2792-49ac-ac3a-1da222890e46"
                                              accid="n"/>
                                        </note>
-                                       <note xml:id="note-0000000741907887" accid.ges="s" oct="4"
-                                          pname="g">
-                                          <accid xml:id="scf6ca88-2792-49ac-ac3a-1da222890e46"
-                                             accid="s"/>
+                                       <note xml:id="note-0000000741907887" oct="4" pname="g">
+                                          <accid xml:id="scf6ca88-2792-49ac-ac3a-1da222890e46" accid="s"/>
                                        </note>
                                        <note xml:id="note-0000000992030329" oct="4" pname="b"/>
                                     </chord>
@@ -30100,10 +30087,8 @@
                                        stem.dir="down"/>
                                  </beam>
                                  <beam xml:id="beam-0000000590333123">
-                                    <note xml:id="note-0000000354349121" accid.ges="s" dur="16"
-                                       oct="2" pname="g" stem.dir="down">
-                                       <accid xml:id="b3f861ed-83e6-46dc-b296-b327f736e925"
-                                          accid="s"/>
+                                    <note xml:id="note-0000000354349121" dur="16" oct="2" pname="g" stem.dir="down">
+                                       <accid xml:id="b3f861ed-83e6-46dc-b296-b327f736e925" accid="s"/>
                                     </note>
                                     <note xml:id="note-0000001303125676" dur="16" oct="3" pname="g"
                                        stem.dir="down">
@@ -32955,8 +32940,7 @@
                                        stem.dir="down">
                                        <accid xml:id="accid-0000001848241457" accid="n"/>
                                     </note>
-                                    <note xml:id="note-0000000043213944" accid.ges="s" dur="16"
-                                       oct="5" pname="g" stem.dir="down"/>
+                                    <note xml:id="note-0000000043213944" dur="16" oct="5" pname="g" stem.dir="down"/>
                                     <note xml:id="note-0000000447284122" dur="16" oct="6" pname="d"
                                        stem.dir="down"/>
                                     <note xml:id="note-0000001311473954" dur="16" oct="6" pname="c"
@@ -57631,8 +57615,7 @@
                                  <beam xml:id="beam-0000001106910647">
                                     <note xml:id="note-0000000814038100" dur="16" oct="3" pname="g"
                                        stem.dir="down"/>
-                                    <note xml:id="note-0000001752739911" dur="16" oct="4" pname="e"
-                                       stem.dir="down"/>
+                                    <note xml:id="note-0000001752739911" accid.ges="f" dur="16" oct="4" pname="e" stem.dir="down"/>
                                  </beam>
                                  <beam xml:id="beam-0000000882725642">
                                     <note xml:id="note-0000001355314342" accid.ges="f" dur="16"
@@ -63794,8 +63777,7 @@
                                     pname="b" stem.dir="up"/>
                               </beam>
                               <beam xml:id="beam-0000000373358125">
-                                 <note xml:id="note-0000000545492373" dur="8" oct="1" pname="a"
-                                    stem.dir="up"/>
+                                 <note xml:id="note-0000000545492373" accid.ges="f" dur="8" oct="1" pname="a" stem.dir="up"/>
                                  <note xml:id="note-0000000219403697" accid.ges="f" dur="8" oct="1"
                                     pname="b" stem.dir="up"/>
                                  <note xml:id="note-0000002049286673" accid.ges="f" dur="8" oct="1"
@@ -65542,8 +65524,7 @@
                                     pname="f" stem.dir="down"/>
                                  <note xml:id="note-0000001474119437" cue="true" dur="16" oct="5"
                                     pname="d" stem.dir="down"/>
-                                 <note xml:id="note-0000001494093823" accid.ges="f" cue="true"
-                                    dur="16" oct="5" pname="c" stem.dir="down">
+                                 <note xml:id="note-0000001494093823" cue="true" dur="16" oct="5" pname="c" stem.dir="down">
                                     <accid xml:id="ab679cd8-a193-4bf2-b0d6-4c4263cb557d" accid="f"/>
                                  </note>
                                  <note xml:id="note-0000001476394609" accid.ges="f" cue="true"
@@ -65668,12 +65649,10 @@
                                     pname="d" staff="2" stem.dir="up"/>
                               </beam>
                               <beam xml:id="beam-0000000547963195">
-                                 <note xml:id="note-0000001625563976" accid.ges="f" cue="true"
-                                    dur="16" oct="3" pname="c" staff="2" stem.dir="down">
+                                 <note xml:id="note-0000001625563976" cue="true" dur="16" oct="3" pname="c" staff="2" stem.dir="down">
                                     <accid xml:id="accid-0000001871102671" accid="f"/>
                                  </note>
-                                 <note xml:id="note-0000001223051778" cue="true" dur="16" oct="2"
-                                    pname="a" staff="2" stem.dir="down"/>
+                                 <note xml:id="note-0000001223051778" accid.ges="f" cue="true" dur="16" oct="2" pname="a" staff="2" stem.dir="down"/>
                                  <note xml:id="note-0000000135896997" cue="true" dur="16" oct="2"
                                     pname="f" staff="2" stem.dir="down"/>
                                  <note xml:id="note-0000001855726812" cue="true" accid.ges="f"
@@ -67233,8 +67212,7 @@
                                  </chord>
                                  <beam xml:id="beam-0000000596572637">
                                     <chord xml:id="chord-0000001698236255" dur="8" stem.dir="down">
-                                       <note xml:id="note-0000001155407169" accid.ges="f" oct="5"
-                                          pname="d"/>
+                                       <note xml:id="note-0000001155407169" oct="5" pname="d"/>
                                        <note xml:id="note-0000001486844589" accid.ges="s" oct="5"
                                           pname="g"/>
                                     </chord>
@@ -67328,8 +67306,7 @@
                                     <note xml:id="note-0000001976731693" oct="5" pname="a"/>
                                  </chord>
                                  <chord xml:id="chord-0000000548957377" dur="8" stem.dir="down">
-                                    <note xml:id="note-0000000829284218" accid.ges="f" oct="5"
-                                       pname="d"/>
+                                    <note xml:id="note-0000000829284218" oct="5" pname="d"/>
                                     <note xml:id="note-0000001159051753" accid.ges="s" oct="5"
                                        pname="g"/>
                                  </chord>
