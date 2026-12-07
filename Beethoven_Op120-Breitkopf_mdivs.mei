@@ -57972,14 +57972,14 @@
                                  fontsize="120.00%" fontweight="bold">VAR. XXXII</rend>
                            </label>
                            <staffDef xml:id="xb5be8135-a0c0-4632-9f62-52816357caf9" lines="5" n="1">
-                              <keySig xml:id="x985bf291-4ac4-4950-8b7f-b445ca57138d" sig="0"/>
+                              <keySig xml:id="x985bf291-4ac4-4950-8b7f-b445ca57138d" sig="3f"/>
                               <clef xml:id="x05c4f0b1-c9e2-42ed-8b29-da51cb81f5e8" shape="G"
                                  line="2"/>
                               <meterSig xml:id="x394dcde3-a2bb-4bbc-86b4-6bd07483455a" count="2"
                                  unit="4" sym="cut"/>
                            </staffDef>
                            <staffDef xml:id="x74b8f4a3-a5af-45cb-8297-8134b7fe8225" lines="5" n="2">
-                              <keySig xml:id="xd4d8bf26-0d64-49df-83cc-a3a917f2a165" sig="0"/>
+                              <keySig xml:id="xd4d8bf26-0d64-49df-83cc-a3a917f2a165" sig="3f"/>
                               <clef xml:id="xd5986ae0-d884-4236-95b6-11a64107332a" shape="F"
                                  line="4"/>
                               <meterSig xml:id="x880743e1-47e0-495c-befb-d47899516f7c" count="2"
