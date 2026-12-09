@@ -46470,7 +46470,7 @@
                                     <note xml:id="note-0000001764566398" dur="64" oct="4" pname="b" stem.dir="down">
                                        <accid xml:id="accid-0000000212956454" accid="n"/>
                                     </note>
-                                    <note xml:id="note-0000001194095201" accid.ges="f" dur="64" oct="5" pname="d" stem.dir="down">
+                                    <note xml:id="note-0000001194095201" dur="64" oct="5" pname="d" stem.dir="down">
                                        <accid xml:id="accid-0000002053996739" accid.ges="n"/>
                                     </note>
                                     <note xml:id="note-0000000554291875" dur="64" oct="4" pname="b" stem.dir="down"/>
